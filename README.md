@@ -12,6 +12,8 @@ This project detects and tracks multiple players in a sports video using YOLOv8 
 
 ## Tech Stack
 
+
+
 * Python
 * OpenCV
 * YOLOv8
@@ -56,3 +58,9 @@ Deep SORT
 * Use YOLOv8m for better accuracy
 * Add trajectory visualization
 * Improve re-identification
+  Links:
+  
+
+  Video lInk : https://drive.google.com/file/d/1_T9vtUDfqugS2SdrcH3YuZJmBs9uIS_S/view?usp=sharing
+Deployment Link :https://multi-image-detection.streamlit.app/
+
