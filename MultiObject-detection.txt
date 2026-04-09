@@ -1,0 +1,7 @@
+Multi-Object Detection and Tracking in Sports Video
+This project implements a computer vision pipeline to detect and track multiple players in a sports video. The system uses YOLOv8 for object detection and Deep SORT for multi-object tracking.
+YOLOv8 is chosen due to its high speed and accuracy in detecting objects such as persons. Deep SORT is used to assign consistent IDs to detected objects across frames using motion and appearance features.
+The system processes video frame by frame. Each frame is passed through the YOLO model to detect players. These detections are then passed to the tracker, which assigns unique IDs and maintains identity consistency.
+Challenges encountered include occlusion between players, similar appearances, and motion blur. These sometimes lead to temporary ID switching or missed detections.
+The system performs well in moderately crowded scenes and demonstrates effective multi-object tracking. Future improvements include using more advanced detection models, improving re-identification, and adding trajectory visualization.
+
